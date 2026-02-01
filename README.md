@@ -1,5 +1,7 @@
 # Lab 4 - Simple Class Declaration - Constructors and Other Methods
 
+In this lab you will not create any main.cpp file.
+
 Declare a class **Rectangle** in rectangle.h file. Do not define the methods in this file.
 
 Data members:
